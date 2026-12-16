@@ -1,0 +1,29 @@
+{
+  "models": [
+    "active/20261214_211418_0.pt"
+  ],
+  "preset": "custom",
+  "start_date": "2018-01-01",
+  "end_date": "2021-08-30",
+  "created_at": "2026-12-14T21:15:04",
+  "results": [
+    {
+      "model_type": "mlp",
+      "n_train": 31776,
+      "n_val": 0,
+      "final_train_loss": 0.12929695392963508,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 3,
+        "neurons": 128,
+        "activation": "relu",
+        "dropout": 0.1,
+        "epochs": 60,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    }
+  ]
+}

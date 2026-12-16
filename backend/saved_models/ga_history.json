@@ -1,0 +1,458 @@
+[
+  [
+    {
+      "fitness": 2.278418144592253,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.0,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.4377438411039782,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 64,
+        "activation": "elu",
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "batch_size": 128,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.4976095648143715,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 3,
+        "neurons": 32,
+        "activation": "relu",
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "batch_size": 512,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.5320869352456956,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 3,
+        "neurons": 128,
+        "activation": "relu",
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.701108114338416,
+      "hp": {
+        "model_type": "gru",
+        "hidden_layers": 4,
+        "neurons": 32,
+        "activation": "gelu",
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "batch_size": 256,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.705277478024464,
+      "hp": {
+        "model_type": "gru",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "relu",
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 3.2430489595509298,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 4,
+        "neurons": 32,
+        "activation": "tanh",
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 512,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 3.3531545630414725,
+      "hp": {
+        "model_type": "gru",
+        "hidden_layers": 3,
+        "neurons": 64,
+        "activation": "tanh",
+        "dropout": 0.3,
+        "learning_rate": 0.002,
+        "batch_size": 128,
+        "loss": "mse",
+        "gru_hidden": 16
+      }
+    }
+  ],
+  [
+    {
+      "fitness": 2.278418144592253,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.0,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.3210557754654575,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 4,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.4377438411039782,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 64,
+        "activation": "elu",
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "batch_size": 128,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.4500583698970515,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.5777428096788806,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 64,
+        "activation": "elu",
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 128,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.8176055444248203,
+      "hp": {
+        "model_type": "gru",
+        "hidden_layers": 4,
+        "neurons": 32,
+        "activation": "gelu",
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "batch_size": 256,
+        "loss": "mse",
+        "gru_hidden": 64
+      }
+    },
+    {
+      "fitness": 2.8601233846745435,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 64,
+        "activation": "elu",
+        "dropout": 0.0,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 3.5825102486660176,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 1,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    }
+  ],
+  [
+    {
+      "fitness": 2.278418144592253,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.0,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.3210557754654575,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 4,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.42474505331441,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 4,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.565065750682439,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 32,
+        "activation": "gelu",
+        "dropout": 0.0,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.583306956548127,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 4,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "batch_size": 512,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.6965350683555878,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 64,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.7852900769055844,
+      "hp": {
+        "model_type": "gru",
+        "hidden_layers": 4,
+        "neurons": 32,
+        "activation": "gelu",
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "huber",
+        "gru_hidden": 64
+      }
+    },
+    {
+      "fitness": 3.139042673586479,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "gelu",
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    }
+  ],
+  [
+    {
+      "fitness": 2.278418144592253,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.0,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.3210557754654575,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 4,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.335115463274278,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 3,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.4905961253770506,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 1,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.0,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.4935676624500567,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "l1",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.5885001600353794,
+      "hp": {
+        "model_type": "gru",
+        "hidden_layers": 2,
+        "neurons": 64,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "batch_size": 128,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.605740371294498,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 4,
+        "neurons": 32,
+        "activation": "elu",
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 512,
+        "loss": "huber",
+        "gru_hidden": 32
+      }
+    },
+    {
+      "fitness": 2.7118512232902696,
+      "hp": {
+        "model_type": "mlp",
+        "hidden_layers": 2,
+        "neurons": 128,
+        "activation": "elu",
+        "dropout": 0.0,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "loss": "mse",
+        "gru_hidden": 32
+      }
+    }
+  ]
+]
